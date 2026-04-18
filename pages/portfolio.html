@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Emran Hossen</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="../index.html">EMRAN HOSSEN</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-white border-bottom py-5 mb-5">
+        <div class="container text-center">
+            <h1 class="display-5 fw-bold text-dark">Portfolio & Credentials</h1>
+            <p class="text-muted">A detailed overview of my personal and professional background.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-7">
+                <section class="bg-white p-4 rounded shadow-sm mb-4">
+                    <h3 class="fw-bold mb-4 border-bottom pb-2">Personal Information</h3>
+                    <p><span class="info-label">Full Name:</span> Emran Hossen</p>
+                    <p><span class="info-label">Mobile:</span> 01739642983</p>
+                    <p><span class="info-label">Email:</span> dev.emranhossen@gmail.com</p>
+                    <p><span class="info-label">Nationality:</span> Bangladeshi</p>
+                    <p><span class="info-label">Language:</span> Bengali, English</p>
+                </section>
+
+                <section class="bg-white p-4 rounded shadow-sm mb-4">
+                    <h3 class="fw-bold mb-4 border-bottom pb-2">Educational Information</h3>
+                    <div class="table-responsive">
+                        <table class="table table-hover border">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Level</th>
+                                    <th>Institution</th>
+                                    <th>Group</th>
+                                    <th>Year</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>SSC</td>
+                                    <td>Sutria High School</td>
+                                    <td>Science</td>
+                                    <td>2019</td>
+                                </tr>
+                                <tr>
+                                    <td>HSC</td>
+                                    <td>Bara Chapa Union Adarsha Degree College</td>
+                                    <td>Science</td>
+                                    <td>2021</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+            <div class="col-lg-5">
+                <section class="bg-white p-4 rounded shadow-sm mb-4">
+                    <h3 class="fw-bold mb-4 border-bottom pb-2">Special Skills</h3>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-primary px-3 py-2">Responsive Web Design</span>
+                        <span class="badge bg-primary px-3 py-2">Bootstrap Layouts</span>
+                        <span class="badge bg-primary px-3 py-2">JavaScript Logic</span>
+                        <span class="badge bg-primary px-3 py-2">UI Implementation</span>
+                        <span class="badge bg-primary px-3 py-2">Problem Solving</span>
+                    </div>
+                </section>
+
+                <section class="bg-white p-4 rounded shadow-sm mb-4">
+                    <h3 class="fw-bold mb-4 border-bottom pb-2">Certifications</h3>
+                    <p class="text-muted small">View my professional training completion proofs.</p>
+                    <button type="button" class="btn btn-outline-primary w-100" data-bs-toggle="modal" data-bs-target="#certModal">
+                        Open Training Certificates
+                    </button>
+                </section>
+
+                <section class="bg-white p-4 rounded shadow-sm">
+                    <h3 class="fw-bold mb-4 border-bottom pb-2">Working Experience</h3>
+                    <div class="experience-box mb-3">
+                        <h5 class="fw-bold mb-1">Junior Web Developer</h5>
+                        <p class="text-muted small mb-1">Freelance Projects | 2022 - Present</p>
+                        <p class="small">Developing custom responsive websites for local businesses and personal brands using Bootstrap.</p>
+                    </div>
+                    <div class="experience-box">
+                        <h5 class="fw-bold mb-1">UI/UX Contributor</h5>
+                        <p class="text-muted small mb-1">Open Source Projects | 2021</p>
+                        <p class="small">Collaborated on designing accessible navigation components for community-driven templates.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="certModal" tabindex="-1" aria-labelledby="certModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="certModalLabel">Training & Certification</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="p-4 bg-light rounded border mb-3">
+                        <h6 class="fw-bold">Professional Web Design Course</h6>
+                        <p class="text-muted small">Completed: 2026</p>
+                        <p class="mb-0">Credential ID: WDD-REG-006323</p>
+                    </div>
+                    <div class="p-4 bg-light rounded border">
+                        <h6 class="fw-bold">Programming Hero Level 1</h6>
+                        <p class="text-muted small">Completed: 2025</p>
+                        <p class="mb-0">Credential ID: PH-Web-42983</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center mt-5">
+        <div class="container">
+            <p class="mb-1 fw-bold">Emran Hossen | 01739642983</p>
+            <p class="mb-2">dev.emranhossen@gmail.com</p>
+            <hr class="w-50 mx-auto">
+            <div id="live-date-time" class="small text-muted"></div>
+            <p class="mt-2 small text-secondary">&copy; 2026 All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
